@@ -15,6 +15,39 @@ To write your own scripts, you should be able to use the inbuilt "New Boop Scrip
 2. ### Changing config.
 
 Clicking on the setting cog in the top right corner of the app, should open `config.toml` in your preferred text editor. If not you can find the config file in your config directory. Check [this](https://docs.rs/dirs-next/2.0.0/dirs_next/fn.config_dir.html) for the exact location for your OS.
+The config should have the current defaults already.
+
+```toml
+[global]
+# theme name
+custom_css = ""  
+# Width at launch time
+width = 900
+# Height at launch time
+height = 400
+
+[vars]
+# Editor font
+font = '"SF mono", "Cascadia Code", "CascadiaCode Nerd Font", "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif'
+# Global font size
+font_size = '30px'
+# Self explanatory
+editor_font_size = '20px'
+gutter_size = '4.2rem'
+gutter_color = '#161616c2'
+editor_color = '#1f1f1fc2'
+gutter_text_color = '#999'
+editor_text_color = 'white'
+seperator_width = '1.2px'
+seperator_color = '#f0f0fe2'
+# syntax 
+syntax_comment = '#888ea6'
+syntax_string = '#ff4c7c'
+syntax_attribute = '#4cffb2'
+syntax_number = '#ffb24c'
+syntax_extra = '#3586ff'
+syntax_keyword = '#32ff47'
+```
 
 3. ### Custom themes
 
