@@ -80,6 +80,8 @@ This is also an issue in tauri, and has been fixed. Also waiting for a release f
 
 Create an [issue](https://github.com/Blakeinstein/Bloop/issues)
 
+4. I get a server IP address not found error when I launch the app sometimes.
 
+This, also is a fixed [issue in tauri](https://github.com/tauri-apps/tauri/issues/2201) that I am waiting to be released to merge it with the app.
 
 
