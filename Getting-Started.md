@@ -25,6 +25,8 @@ custom_css = ""
 width = 900
 # Height at launch time
 height = 400
+# Always on top
+always_on_top = false
 
 [vars]
 # Editor font
