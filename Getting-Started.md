@@ -70,20 +70,7 @@ custom_css = "themeFile"
 > NOTE: Imports are currently not supported, you probably would want to convert url imports to base64. This is planned however, until its implemented in tauri itself
 
 ## FAQ
-1. I can't resize the window on windows?
-
-This is an issue in the frameless implementation of tauri. It has been fixed, and I am just waiting for a release to merge it with bloop.
-
-2. Editor is not autofocused
-
-This is also an issue in tauri, and has been fixed. Also waiting for a release for this one.
-
-3. I found a problem, or have a suggestion!
-
-Create an [issue](https://github.com/Blakeinstein/Bloop/issues)
-
-4. I get a server IP address not found error when I launch the app sometimes.
-
-This, also is a fixed [issue in tauri](https://github.com/tauri-apps/tauri/issues/2201) that I am waiting to be released to merge it with the app.
+1. I Found an issue.
+> Please create an [issue](https://github.com/Blakeinstein/Bloop/issues/new)
 
 
